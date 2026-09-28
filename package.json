@@ -1,9 +1,10 @@
 {
   "name": "com.wtfgames.hephaestus.addressables",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Hephaestus Addressables",
   "description": "Hephaestus Addressables is a part of the Hephaestus Core framework. It wraps Unity Addressables behind a Zenject-friendly manager so client code depends on Hephaestus instead of the Unity Addressables API directly (addressables -> hephaestus.addressables -> client).",
-  "unity": "2019.2",
+  "license": "GPL-3.0-or-later",
+  "unity": "6000.0",
   "keywords": [
     "unity",
     "mobile",
@@ -21,6 +22,6 @@
     "com.unity.addressables": "4.0.1"
   },
   "publishConfig": {
-    "registry": "http://18.195.169.73:4873/"
+    "registry": "https://upm.wtfgames.com.ua/"
   }
 }
