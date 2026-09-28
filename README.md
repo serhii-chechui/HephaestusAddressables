@@ -14,8 +14,9 @@ in your own assemblies.
 
 ## Dependencies
 
-- `com.unity.addressables` (verify the exact version against your Editor)
-- `com.svermeulen.extenject`
+- Unity 6 (`6000.0`) or newer.
+- `com.unity.addressables` `4.0.1`.
+- `com.svermeulen.extenject` `9.2.0-stcf3`.
 
 ## Installation (Zenject)
 
@@ -62,3 +63,12 @@ public class TrackLoader
 
 The manager tracks the handle for every loaded asset and every instance, so releasing by
 the asset/instance is enough; `ReleaseAll` runs automatically on dispose (configurable).
+
+## License
+
+Copyright (C) 2026-2026 Serhii Chechui (WTFGames).
+
+Hephaestus Addressables is free software: you can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later version
+(`GPL-3.0-or-later`). See [LICENSE.md](LICENSE.md) for the full text.
