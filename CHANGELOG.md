@@ -3,6 +3,12 @@
 All notable changes to this package are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [1.0.2] - 2026-12-25
+
+### Changed
+
+- Relicensed from `GPL-3.0-or-later` to `MPL-2.0`.
+
 ## [1.0.1]
 
 ### Changed
