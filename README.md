@@ -68,7 +68,5 @@ the asset/instance is enough; `ReleaseAll` runs automatically on dispose (config
 
 Copyright (C) 2026-2026 Serhii Chechui (WTFGames).
 
-Hephaestus Addressables is free software: you can redistribute it and/or modify it
-under the terms of the GNU General Public License as published by the Free Software
-Foundation, either version 3 of the License, or (at your option) any later version
-(`GPL-3.0-or-later`). See [LICENSE.md](LICENSE.md) for the full text.
+Hephaestus Addressables is licensed under the [Mozilla Public License 2.0](https://mozilla.org/MPL/2.0/)
+(`MPL-2.0`). See [LICENSE.md](LICENSE.md) for the full text.

@@ -3,7 +3,7 @@
   "version": "1.0.1",
   "displayName": "Hephaestus Addressables",
   "description": "Hephaestus Addressables is a part of the Hephaestus Core framework. It wraps Unity Addressables behind a Zenject-friendly manager so client code depends on Hephaestus instead of the Unity Addressables API directly (addressables -> hephaestus.addressables -> client).",
-  "license": "GPL-3.0-or-later",
+  "license": "MPL-2.0",
   "unity": "6000.0",
   "keywords": [
     "unity",
